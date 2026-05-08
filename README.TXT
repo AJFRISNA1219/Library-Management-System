@@ -30,3 +30,5 @@ the projects runtime path.
 in the Projects window and choose Properties. Then click Run and enter the
 class name in the Main Class field. Alternatively, you can manually type the
 class name in the manifest Main-Class element.
+
+https://www.linkedin.com/posts/risnajawfar1318_softwareengineering-java-mysql-activity-7428483152521723904-xhew?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGD5aHkBXGCoX-Ic1nA4eeNwBwS08EZl92k
